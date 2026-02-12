@@ -1,0 +1,2050 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ekomart - Grocery Store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div>About Us | My Account | Wishlist</div>
+  <div>We deliver to your everyday from 7:00 to 22:00</div>
+  <div>English | USD | Track Order</div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">GROCERY</div>
+
+  <div class="search-area">
+    <div class="ek-category">
+      <button class="ek-category-btn">☰ Categories</button>
+
+      <div class="ek-category-dropdown">
+
+        <div class="ek-cat-item">
+          <div class="ek-cat-title" onclick="toggleSub(event,this)">
+            <a href="shop.html?category=breakfast">🍎 Breakfast & Dairy</a>
+            <span class="icon">+</span>
+          </div>
+          <ul class="ek-submenu">
+            <li><a href="shop.html?category=milk">Milk</a></li>
+            <li><a href="shop.html?category=butter">Butter</a></li>
+            <li><a href="shop.html?category=cheese">Cheese</a></li>
+          </ul>
+        </div>
+
+        <div class="ek-cat-item">
+          <div class="ek-cat-title" onclick="toggleSub(event,this)">
+            <a href="shop.html?category=meat">🥩 Meats & Seafood</a>
+            <span class="icon">+</span>
+          </div>
+          <ul class="ek-submenu">
+            <li><a href="shop.html?category=chicken">Chicken</a></li>
+            <li><a href="shop.html?category=fish">Fish</a></li>
+            <li><a href="shop.html?category=mutton">Mutton</a></li>
+          </ul>
+        </div>
+
+        <div class="ek-cat-item">
+          <div class="ek-cat-title" onclick="toggleSub(event,this)">
+            <a href="shop.html?category=bakery">🍞 Breads & Bakery</a>
+            <span class="icon">+</span>
+          </div>
+          <ul class="ek-submenu">
+            <li><a href="shop.html?category=bread">Bread</a></li>
+            <li><a href="shop.html?category=cake">Cakes</a></li>
+            <li><a href="shop.html?category=cookies">Cookies</a></li>
+          </ul>
+        </div>
+
+        <div class="ek-cat-item">
+          <div class="ek-cat-title">
+            <a href="shop.html?category=frozen">❄ Frozen Foods</a>
+          </div>
+        </div>
+
+        <div class="ek-cat-item">
+          <div class="ek-cat-title">
+            <a href="shop.html?category=grocery">🛒 Grocery & Staples</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+   <input type="text" id="searchInput" placeholder="Search for products, categories or brands">
+<button class="search-btn" onclick="doSearch()">Search</button>
+
+  </div>
+
+  <div class="icons">
+    <span>👤 Account</span>
+   <a href="wishlist.html" style="text-decoration:none; color:inherit;">
+  ❤️ Wishlist (<span id="wishlistCount">0</span>)
+</a>
+
+ <a href="cart.html" style="text-decoration:none; color:inherit;">
+    🛒 My Cart (<span id="cartCount">0</span>)
+  </a>
+  </div>
+</header>
+<nav class="navbar">
+  <ul class="nav-menu">
+
+    <li><a href="#">Home</a></li>
+   <li><a href="about.html">About</a></li>
+
+    <!-- ===== SHOP ITEM ===== -->
+    <li class="shop-item">
+      <a href="#">Shop</a>
+
+      <!-- ===== MEGA MENU ===== -->
+      <div class="shop-mega">
+        
+        <!-- Column 1 -->
+        <div class="mega-col">
+          <h4>Shop Layout</h4>
+         <a href="shop.html">Shop Grid Sidebar</a>
+
+          <a href="#">Shop List Sidebar</a>
+          <a href="#">Shop Top Filter Grid</a>
+          <a href="#">Shop Top Filter List</a>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="mega-col">
+          <h4>Shop Details</h4>
+          <a href="#">Shop Details</a>
+          <a href="#">Shop Details V2</a>
+          <a href="#">Shop Details V3</a>
+          <a href="#">Shop Details V4</a>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="mega-col">
+          <h4>Product Feature</h4>
+          <a href="#">Variable product</a>
+          <a href="#">Affiliate product</a>
+          <a href="#">Shop Details Group</a>
+          <a href="#">Shop Compare</a>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="mega-col">
+          <h4>Shop Others</h4>
+           <a href="cart.html">Cart</a>
+          <a href="#">Checkout</a>
+          <a href="#">Track Order</a>
+        </div>
+
+      </div>
+    </li>
+    <li class="vendor-item">
+  <a href="#">Vendor</a>
+  <ul class="vendor-dropdown">
+    <li><a href="#">Vendor List</a></li>
+    <li><a href="#">Vendor Grid</a></li>
+    <li><a href="#">Vendor Details</a></li>
+  </ul>
+</li>
+
+   <li class="pages-item">
+  <a href="#">Pages</a>
+  <ul class="pages-dropdown">
+    <li><a href="#">About</a></li>
+    <li><a href="#">Store</a></li>
+    <li><a href="#">Faq's</a></li>
+    <li><a href="#">Invoice</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Register</a></li>
+    <li><a href="#">Login</a></li>
+    <li><a href="#">Privacy Policy</a></li>
+    <li><a href="#">Cookies Policy</a></li>
+    <li><a href="#">Terms & Condition</a></li>
+    <li><a href="#">Error</a></li>
+  </ul>
+</li>
+<li class="blog-item">
+  <a href="#">Blog</a>
+  <ul class="blog-dropdown">
+    <li><a href="#">Blog</a></li>
+    <li><a href="#">Blog List Right Sidebar</a></li>
+    <li><a href="#">Blog List Left Sidebar</a></li>
+    <li><a href="#">Blog Details</a></li>
+  </ul>
+</li>
+    <li><a href="contact.html">Contact</a></li>
+
+
+
+  </ul>
+</nav>
+
+
+<!-- 🔥 HERO SLIDER (YAHI ADD HUA HAI) -->
+<section class="hero-slider">
+
+  <div class="slide active" style="background-image:url('image/gr.png')">
+    <div class="hero-content">
+      <p class="small-text">Get up to 30% off on your first $150 purchase</p>
+      <h1>Do not miss our amazing grocery deals</h1>
+      <button class="shop-btn">Shop Now →</button>
+    </div>
+  </div>
+
+  <div class="slide" style="background-image:url('image/ggg.png')">
+    <div class="hero-content">
+      <p class="small-text">Fresh & Organic Products</p>
+      <h1>Healthy food for your family</h1>
+      <button class="shop-btn">Shop Now →</button>
+    </div>
+  </div>
+
+  <div class="slide" style="background-image:url('image/03.png')">
+    <div class="hero-content">
+      <p class="small-text">Daily essentials at best price</p>
+      <h1>Best quality grocery items</h1>
+      <button class="shop-btn">Shop Now →</button>
+    </div>
+  </div>
+
+  <button class="nav prev">&#10094;</button>
+  <button class="nav next">&#10095;</button>
+
+</section>
+
+<!-- CATEGORY SECTION -->
+<section class="category-section">
+  <div class="category-grid">
+
+    <a href="shop.html?category=vegetables" class="cat-card">
+      <img src="image/01.png">
+      <p>Organic<br>Vegetable</p>
+    </a>
+
+    <a href="shop.html?category=fruits" class="cat-card">
+      <img src="image/02.png">
+      <p>Organic<br>Fruits</p>
+    </a>
+
+    <a href="shop.html?category=oil" class="cat-card">
+      <img src="image/033.png">
+      <p>Organic<br>Oil</p>
+    </a>
+
+    <a href="shop.html?category=snacks" class="cat-card">
+      <img src="image/04.png">
+      <p>Organic<br>Snacks</p>
+    </a>
+
+    <a href="shop.html?category=oranges" class="cat-card">
+      <img src="image/05.png">
+      <p>Organic<br>Orange</p>
+    </a>
+
+    <a href="shop.html?category=chocolate" class="cat-card">
+      <img src="image/06.png">
+      <p>Organic<br>Chocolate</p>
+    </a>
+
+    <a href="shop.html?category=grains" class="cat-card">
+      <img src="image/07.png">
+      <p>Organic<br>Grains</p>
+    </a>
+
+    <a href="shop.html?category=beverages" class="cat-card">
+      <img src="image/08.png">
+      <p>Organic<br>Beverage</p>
+    </a>
+
+    <a href="shop.html?category=melon" class="cat-card">
+      <img src="image/09.png">
+      <p>Organic<br>Melon</p>
+    </a>
+
+    <a href="shop.html?category=biscuits" class="cat-card">
+      <img src="image/10.png">
+      <p>Organic<br>Biscuits</p>
+    </a>
+
+  </div>
+</section>
+<section class="features">
+  <div class="feature-box">
+    <div class="icon">$</div>
+    <div>
+      <h4>Wide Assortment</h4>
+      <p>Orders $50 or more</p>
+    </div>
+  </div>
+
+  <div class="feature-box">
+    <div class="icon">%</div>
+    <div>
+      <h4>Easy Return Policy</h4>
+      <p>Orders $50 or more</p>
+    </div>
+  </div>
+
+  <div class="feature-box">
+    <div class="icon">★</div>
+    <div>
+      <h4>Best Prices & Offers</h4>
+      <p>Orders $50 or more</p>
+    </div>
+  </div>
+
+  <div class="feature-box">
+    <div class="icon">24/7</div>
+    <div>
+      <h4>Support 24/7</h4>
+      <p>Orders $50 or more</p>
+    </div>
+  </div>
+
+  <div class="feature-box">
+    <div class="icon">$</div>
+    <div>
+      <h4>Best Prices & Offers</h4>
+      <p>Orders $50 or more</p>
+    </div>
+  </div>
+</section>
+<!-- FEATURED GROCERY -->
+<section class="featured-grocery">
+  <div class="fg-header">
+    <h2 class="discount-title">Featured Grocery</h2>
+    <div class="fg-nav">
+  <button onclick="fgSlide(-1)">‹</button>
+  <button onclick="fgSlide(1)">›</button>
+</div>
+
+  </div><!-- Container for side-by-side cards -->
+<div class="cards-container">
+
+  <!-- Card 1 -->
+  <div class="fg-card">
+    <div class="img-box">
+      <span class="offer-badge">25%<br>Off</span>
+      <img src="image/1.jpg" alt="">
+     <div class="action-bar">
+        <div class="wishlist-wrap">
+          <span class="wishlist-text">Add To Wishlist</span>
+         <button class="wishlist-btn" onclick="addWishlist(event,this)">♡</button>
+        </div>
+        <button class="icon-btn" onclick="openCompare(event)">⇄</button>
+     <button onclick="openQuickView(event)">👁</button>
+
+
+      </div>
+    </div>
+   
+    <h4>Nestle Cerelac Mixed Fruits & Wheat with Milk</h4>
+    <p class="pack">500g Pack</p>
+    <div class="price">
+      <span class="new">$36.00</span>
+      <span class="old">$36.00</span>
+    </div>
+    <div class="cart">
+      <input type="number" value="1" min="1">
+    <button onclick="addToCart(event)">Add 🛒</button>
+
+
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="fg-card">
+    <div class="img-box">
+      <span class="offer-badge">25%<br>Off</span>
+      <img src="image/2.png" alt="">
+      <div class="action-bar">
+        <div class="wishlist-wrap">
+          <span class="wishlist-text">Add To Wishlist</span>
+        <button class="icon-btn" onclick="addWishlist(event,this)">♡</button>
+
+        </div>
+        <button class="icon-btn" onclick="openCompare(event)">⇄</button>
+        <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+      </div>
+    </div>
+    <h4>Nestle Cerelac Mixed Fruit</h4>
+    <p class="pack">500g Pack</p>
+    <div class="price">
+      <span class="new">$36.00</span>
+      <span class="old">$36.00</span>
+    </div>
+    <div class="cart">
+      <input type="number" value="1" min="1">
+    <button onclick="addToCart(event)">Add 🛒</button>
+
+
+    </div>
+  </div>
+
+  
+<div class="fg-card">
+<div class="img-box">
+  <span class="offer-badge">25%<br>Off</span>
+  <img src="image/5.png" alt="">
+<div class="action-bar">
+        <div class="wishlist-wrap">
+          <span class="wishlist-text">Add To Wishlist</span>
+          <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p2">♡</button>
+        </div>
+        <button class="icon-btn" onclick="openCompare(event)">⇄</button>
+        <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+      </div>
+    </div>
+ <h4>Nestle  Wheat with Milk</h4>
+        <p class="pack">500g Pack</p>
+        <div class="price">
+          <span class="new">$36.00</span>
+          <span class="old">$36.00</span>
+        </div>
+         <div class="cart">
+      <input type="number" value="1" min="1">
+     <button onclick="addToCart(event)">Add 🛒</button>
+
+
+    </div>
+      </div>
+
+      <div class="fg-card">
+<div class="img-box">
+  <span class="offer-badge">25%<br>Off</span>
+  <img src="image/033.png" alt="">
+
+    <div class="action-bar">
+      <div class="wishlist-wrap">
+          <span class="wishlist-text">Add To Wishlist</span>
+          <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p2">♡</button>
+        </div>
+        <button class="icon-btn" onclick="openCompare(event)">⇄</button>
+        <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+      </div>
+    </div>
+ <h4>Abbott PediaSure Chocolate Refill Pack</h4>
+    <p class="pack">500g Pack</p>
+
+    <div class="price">
+      <span class="new">$36.00</span>
+      <span class="old">$36.00</span>
+    </div>
+        <div class="cart">
+      <input type="number" value="1" min="1">
+    <button onclick="addToCart(event)">Add 🛒</button>
+
+
+    </div>
+      </div>
+
+
+  
+      <div class="fg-card">
+<div class="img-box">
+  <span class="offer-badge">25%<br>Off</span>
+  <img src="image/05.png" alt="">
+
+    <div class="action-bar">
+      <div class="wishlist-wrap">
+          <span class="wishlist-text">Add To Wishlist</span>
+          <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p2">♡</button>
+        </div>
+        <button class="icon-btn" onclick="openCompare(event)">⇄</button>
+        <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+      </div>
+    </div>
+ <h4>Pastine Mellin Filid Angelo 100% Di Grano Tenero</h4>
+    <p class="pack">500g Pack</p>
+
+    <div class="price">
+      <span class="new">$36.00</span>
+      <span class="old">$36.00</span>
+    </div>
+ <div class="cart">
+      <input type="number" value="1" min="1">
+     <button onclick="addToCart(event)">Add 🛒</button>
+
+    </div>
+      </div>
+      <div class="fg-card">
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+    <img src="image/3.png" alt="">
+
+    <div class="action-bar">
+      <div class="wishlist-wrap">
+        <span class="wishlist-text">Add To Wishlist</span>
+        <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p2">♡</button>
+      </div>
+      <!-- Compare -->
+  <div class="wishlist-wrap">
+    <span class="wishlist-text">Compare</span>
+    <button class="icon-btn" onclick="openCompare(event)">⇄</button>
+  </div>
+<div class="wishlist-wrap">
+    <span class="wishlist-text">Quick View</span>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+
+    </div>
+  </div>
+
+  <h4> Milk</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addToCart(event)">Add 🛒</button>
+
+  </div>
+</div>
+
+</section>
+
+ <h2 class="discount-title">Products With Discounts</h2>
+
+
+<section class="pwd-section">
+  <div class="pwd-wrapper">
+
+    <!-- LEFT SIDE -->
+    <div class="pwd-left">
+
+  <div class="pwd-banner orange">
+    <div class="pwd-text">
+      <h3>Alpro Organic Flavored<br>Fresh Juice</h3>
+      <span>Only</span>
+      <h2>$15.00</h2>
+    </div>
+    <img src="image/io.png">
+  </div>
+
+  <div class="pwd-banner green">
+    <div class="pwd-text">
+      <h3>Alpro Organic Flavored<br>Fresh Juice</h3>
+      <span>Only</span>
+      <h2>$15.00</h2>
+    </div>
+    <img src="image/real.png">
+  </div>
+
+  <div class="pwd-banner blue">
+    <div class="pwd-text">
+      <h3>Alpro Organic Flavored<br>Fresh Juice</h3>
+      <span>Only</span>
+      <h2>$15.00</h2>
+    </div>
+    <img src="image/juice.png">
+  </div>
+
+</div>
+
+
+    <!-- RIGHT SIDE -->
+    <div class="pwd-right">
+
+      <!-- CARD -->
+      <div class="pwd-card">
+        <span class="pwd-off">25%<br>Off</span>
+        <img src="image/5.png">
+        <h4>Nestle Cerelac Mixed Fruits & Wheat with Milk</h4>
+        <p>500g Pack</p>
+
+        <div class="pwd-price">
+          <span class="new">$36.00</span>
+          <span class="old">$36.00</span>
+        </div>
+
+        <div class="pwd-cart">
+          <input type="number" value="1">
+          <button>Add 🛒</button>
+        </div>
+      </div>
+
+      <!-- DUPLICATE CARD -->
+      <div class="pwd-card">
+        <span class="pwd-off">25%<br>Off</span>
+        <img src="image/05.png">
+        <h4>Nestle Cerelac Mixed Fruits & Wheat with Milk</h4>
+        <p>500g Pack</p>
+        <div class="pwd-price">
+          <span class="new">$36.00</span>
+          <span class="old">$36.00</span>
+        </div>
+        <div class="pwd-cart">
+          <input type="number" value="1">
+          <button>Add 🛒</button>
+        </div>
+      </div>
+
+      <div class="pwd-card">
+        <span class="pwd-off">25%<br>Off</span>
+        <img src="image/033.png">
+        <h4>Nestle Cerelac Mixed Fruits & Wheat with Milk</h4>
+        <p>500g Pack</p>
+        <div class="pwd-price">
+          <span class="new">$36.00</span>
+          <span class="old">$36.00</span>
+        </div>
+        <div class="pwd-cart">
+          <input type="number" value="1">
+          <button>Add 🛒</button>
+        </div>
+      </div>
+
+      <div class="pwd-card">
+        <span class="pwd-off">25%<br>Off</span>
+        <img src="image/1.jpg">
+        <h4>Nestle Cerelac Mixed Fruits & Wheat with Milk</h4>
+        <p>500g Pack</p>
+        <div class="pwd-price">
+          <span class="new">$36.00</span>
+          <span class="old">$36.00</span>
+        </div>
+        <div class="pwd-cart">
+          <input type="number" value="1">
+          <button>Add 🛒</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="container">
+
+    <div class="top-bar">
+        <h2 class="discount-title">Weekly Best Selling Groceries</h2>
+
+        <div class="tabs">
+            <div class="tab-wrapper">
+  <button class="tab-btn active">Frozen Foods</button>
+  <button class="tab-btn">Diet Foods</button>
+  <button class="tab-btn">Healthy Foods</button>
+  <button class="tab-btn">Vitamin Items</button>
+  <button class="tab-btn">Snacks</button>
+  <button class="tab-btn">Drinks</button>
+</div>
+        </div>
+    </div>
+
+    <div class="product-grid">
+
+        <!-- Product -->
+          <!-- Copy card for others -->
+       <div class="fg-card">
+
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+
+    <img src="image/2.png" alt="">
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-bar">
+       <div class="wishlist-wrap">
+      <span class="wishlist-text">Add To Wishlist</span>
+      <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p1">
+        ♡ 
+      </button></div>
+
+     <button class="icon-btn" onclick="openCompare()(event)">⇄</button>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+</div>
+
+  <h4>Aussie Bubs Goat Milk Infant Formula Stage 1</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addCart(event)">Add 🛒</button>
+  </div>
+
+
+    </div>
+ <div class="fg-card">
+
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+
+    <img src="image/16.png" alt="">
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-bar">
+       <div class="wishlist-wrap">
+      <span class="wishlist-text">Add To Wishlist</span>
+      <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p1">
+        ♡ 
+      </button></div>
+
+     <button class="icon-btn" onclick="openCompare()(event)">⇄</button>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+</div>
+
+  <h4>Aussie Bubs Goat Milk Infant Formula Stage 1</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addCart(event)">Add 🛒</button>
+  </div>
+
+
+    </div>
+
+          <!-- Copy card for others -->
+       <div class="fg-card">
+
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+
+    <img src="image/17.png" alt="">
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-bar">
+       <div class="wishlist-wrap">
+      <span class="wishlist-text">Add To Wishlist</span>
+      <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p1">
+        ♡ 
+      </button></div>
+
+     <button class="icon-btn" onclick="openCompare()(event)">⇄</button>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+</div>
+
+  <h4>Aussie Bubs Goat Milk Infant Formula Stage 1</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addCart(event)">Add 🛒</button>
+  </div>
+
+
+    </div>
+ <div class="fg-card">
+
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+
+    <img src="image/1.jpg" alt="">
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-bar">
+       <div class="wishlist-wrap">
+      <span class="wishlist-text">Add To Wishlist</span>
+      <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p1">
+        ♡ 
+      </button></div>
+
+     <button class="icon-btn" onclick="openCompare()(event)">⇄</button>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+</div>
+
+  <h4>Aussie Bubs Goat Milk Infant Formula Stage 1</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addCart(event)">Add 🛒</button>
+  </div>
+
+
+    </div>
+         <!-- Copy card for others -->
+       <div class="fg-card">
+
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+
+    <img src="image/1.jpg" alt="">
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-bar">
+       <div class="wishlist-wrap">
+      <span class="wishlist-text">Add To Wishlist</span>
+      <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p1">
+        ♡ 
+      </button></div>
+
+     <button class="icon-btn" onclick="openCompare()(event)">⇄</button>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+</div>
+
+  <h4>Aussie Bubs Goat Milk Infant Formula Stage 1</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addCart(event)">Add 🛒</button>
+  </div>
+
+
+    </div>
+ <div class="fg-card">
+
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+
+    <img src="image/20.png" alt="">
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-bar">
+       <div class="wishlist-wrap">
+      <span class="wishlist-text">Add To Wishlist</span>
+      <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p1">
+        ♡ 
+      </button></div>
+
+     <button class="icon-btn" onclick="openCompare()(event)">⇄</button>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+</div>
+
+  <h4>Aussie Bubs Goat Milk Infant Formula Stage 1</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addCart(event)">Add 🛒</button>
+  </div>
+
+
+    </div>
+        <!-- Copy card for others -->
+       <div class="fg-card">
+
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+
+    <img src="image/1.jpg" alt="">
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-bar">
+       <div class="wishlist-wrap">
+      <span class="wishlist-text">Add To Wishlist</span>
+      <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p1">
+        ♡ 
+      </button></div>
+
+     <button class="icon-btn" onclick="openCompare()(event)">⇄</button>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+</div>
+
+  <h4>Aussie Bubs Goat Milk Infant Formula Stage 1</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addCart(event)">Add 🛒</button>
+  </div>
+
+
+    </div>
+ <div class="fg-card">
+
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+
+    <img src="image/22.png" alt="">
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-bar">
+       <div class="wishlist-wrap">
+      <span class="wishlist-text">Add To Wishlist</span>
+      <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p1">
+        ♡ 
+      </button></div>
+
+     <button class="icon-btn" onclick="openCompare()(event)">⇄</button>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+</div>
+
+  <h4>Aussie Bubs Goat Milk Infant Formula Stage 1</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addCart(event)">Add 🛒</button>
+  </div>
+
+
+    </div>
+<div class="fg-card">
+
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+
+    <img src="image/1.jpg" alt="">
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-bar">
+       <div class="wishlist-wrap">
+      <span class="wishlist-text">Add To Wishlist</span>
+      <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p1">
+        ♡ 
+      </button></div>
+
+     <button class="icon-btn" onclick="openCompare()(event)">⇄</button>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+</div>
+
+  <h4>Aussie Bubs Goat Milk Infant Formula Stage 1</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addCart(event)">Add 🛒</button>
+  </div>
+    </div>
+
+    <div class="fg-card">
+
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+
+    <img src="image/24.png" alt="">
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-bar">
+       <div class="wishlist-wrap">
+      <span class="wishlist-text">Add To Wishlist</span>
+      <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p1">
+        ♡ 
+      </button></div>
+
+     <button class="icon-btn" onclick="openCompare()(event)">⇄</button>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+</div>
+
+  <h4>Aussie Bubs Goat Milk Infant Formula Stage 1</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addCart(event)">Add 🛒</button>
+  </div>
+
+
+    </div>
+    <div class="fg-card">
+
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+
+    <img src="image/08.png" alt="">
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-bar">
+       <div class="wishlist-wrap">
+      <span class="wishlist-text">Add To Wishlist</span>
+      <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p1">
+        ♡ 
+      </button></div>
+
+     <button class="icon-btn" onclick="openCompare()(event)">⇄</button>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+</div>
+
+  <h4>Aussie Bubs Goat Milk Infant Formula Stage 1</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addCart(event)">Add 🛒</button>
+  </div>
+
+
+    </div>
+    <div class="fg-card">
+
+  <div class="img-box">
+    <span class="offer-badge">25%<br>Off</span>
+
+    <img src="image/26.png" alt="">
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-bar">
+       <div class="wishlist-wrap">
+      <span class="wishlist-text">Add To Wishlist</span>
+      <button class="icon-btn" onclick="addWishlist(event,this)" data-id="p1">
+        ♡ 
+      </button></div>
+
+     <button class="icon-btn" onclick="openCompare()(event)">⇄</button>
+    <button class="icon-btn" onclick="openQuickView(event)">👁</button>
+  </div>
+</div>
+
+  <h4>Aussie Bubs Goat Milk Infant Formula Stage 1</h4>
+  <p class="pack">500g Pack</p>
+
+  <div class="price">
+    <span class="new">$36.00</span>
+    <span class="old">$36.00</span>
+  </div>
+
+  <div class="cart">
+    <input type="number" value="1" min="1">
+    <button onclick="addCart(event)">Add 🛒</button>
+  </div>
+
+
+    </div>
+
+    </div>
+</section>
+
+<section class="weekend-discount-section">
+  <div class="container">
+    <div class="weekend-grid">
+
+      <!-- CARD 1 -->
+      <div class="deal-card yellow">
+        <span class="deal-badge">Weekend Discount</span>
+        <h2>Drink Fresh Corn Juice</h2>
+        <p>Good Taste</p>
+        <a href="#" class="wd-shop">
+          <span class="plus">+</span> Shop Now
+        </a>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="deal-card green">
+        <span class="deal-badge">Weekend Discount</span>
+        <h2>Organic Lemon</h2>
+        <p>Flavored Banana Chips</p>
+        <a href="#" class="wd-shop">
+          <span class="plus">+</span> Shop Now
+        </a>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="deal-card peach">
+        <span class="deal-badge">Weekend Discount</span>
+        <h2>Nozes Pecamera Brasil</h2>
+        <p>Chocolate Snacks</p>
+        <a href="#" class="wd-shop">
+          <span class="plus">+</span> Shop Now
+        </a>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="deal-card gray">
+        <span class="deal-badge">Weekend Discount</span>
+        <h2>Strawberry Water</h2>
+        <p>Drinks Flavors Awesome</p>
+        <a href="#" class="wd-shop">
+          <span class="plus">+</span> Shop Now
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="trending-products">
+  <h2>Top Trending Products</h2>
+
+  <div class="product-grid">
+
+    <!-- CARD 1 -->
+    <div class="product-card">
+      <span class="offer-badge">25%<br>Off</span>
+      <img src="image/31.png" alt="">
+      <h4>Pastine Mellin Filid</h4>
+      <p class="pack">500g Pack</p>
+      <div class="price">
+        <span class="new">$36.00</span>
+        <span class="old">$36.00</span>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="product-card">
+      <span class="offer-badge">25%<br>Off</span>
+      <img src="image/27.png" alt="">
+      <h4>Di Grano Tenero</h4>
+      <p class="pack">500g Pack</p>
+      <div class="price">
+        <span class="new">$36.00</span>
+        <span class="old">$36.00</span>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="product-card">
+    <span class="offer-badge">25%<br>Off</span>
+      <img src="image/33.png" alt="">
+      <h4>Mellin Grano Tenero</h4>
+      <p class="pack">500g Pack</p>
+      <div class="price">
+        <span class="new">$36.00</span>
+        <span class="old">$36.00</span>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="product-card">
+     <span class="offer-badge">25%<br>Off</span>
+      <img src="image/32.png" alt="">
+      <h4>Grano Tenero</h4>
+      <p class="pack">500g Pack</p>
+      <div class="price">
+        <span class="new">$36.00</span>
+        <span class="old">$36.00</span>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="product-card">
+      <span class="offer-badge">25%<br>Off</span>
+      <img src="image/29.png" alt="">
+      <h4>Jack Fruit</h4>
+      <p class="pack">500g Pack</p>
+      <div class="price">
+        <span class="new">$36.00</span>
+        <span class="old">$36.00</span>
+      </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="product-card">
+      <span class="badge">25% Off</span>
+      <img src="image/311.png" alt="">
+      <h4>Fresh Mango</h4>
+      <p class="pack">500g Pack</p>
+      <div class="price">
+        <span class="new">$36.00</span>
+        <span class="old">$36.00</span>
+      </div>
+    </div>
+
+    <!-- CARD 7 -->
+    <div class="product-card">
+      <span class="badge">25% Off</span>
+      <img src="image/20.png" alt="">
+      <h4>Fresh Juice</h4>
+      <p class="pack">500g Pack</p>
+      <div class="price">
+        <span class="new">$36.00</span>
+        <span class="old">$36.00</span>
+      </div>
+    </div>
+
+    <!-- CARD 8 -->
+    <div class="product-card">
+       <span class="offer-badge">25%<br>Off</span>
+      <img src="image/28.png" alt="">
+      <h4>Pastine Mellin</h4>
+      <p class="pack">500g Pack</p>
+      <div class="price">
+        <span class="new">$36.00</span>
+        <span class="old">$36.00</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="hero-subscribe">
+  <div class="hero-left">
+    <h1>Stay home & get your daily<br>needs from our shop</h1>
+    <p>Start Your Daily Shopping with <span>Nest Mart</span></p>
+
+    <div class="subscribe-box">
+      <input type="email" placeholder="Your email address">
+      <button>Subscribe</button>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img src="image/banner-9.png" alt="">
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- LOGO & INFO -->
+    <div class="footer-col">
+      <div class="footer-logo">
+        <h2><span>Nest</span> Mart & Grocery</h2>
+      </div>
+
+      <p class="footer-desc">Awesome grocery store website template</p>
+
+      <ul class="footer-contact">
+        <li>📍 Address: a,Abhilasha Sky,OPP Yogeshwar Tenament,Nikol,Ahmedabad</li>
+        <li>📞 Call Us: (+91) 9925185238</li>
+        <li>✉ Email: sale@Nest.com</li>
+        <li>⏰ Hours: 10:00 - 18:00, Mon - Sat</li>
+      </ul>
+      <div class="install-app">
+  <h4>Install App</h4>
+  <p>From App Store or Google Play</p>
+
+  <div class="app-buttons">
+    <a href="#">
+      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store">
+    </a>
+
+    <a href="#">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+    </a>
+  </div>
+</div>
+
+    </div>
+    
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Delivery Information</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Support Center</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+
+    <!-- ACCOUNT -->
+    <div class="footer-col">
+      <h4>Account</h4>
+      <ul>
+        <li><a href="#">Sign In</a></li>
+        <li><a href="#">View Cart</a></li>
+        <li><a href="#">My Wishlist</a></li>
+        <li><a href="#">Track My Order</a></li>
+        <li><a href="#">Help Ticket</a></li>
+        <li><a href="#">Shipping Details</a></li>
+        <li><a href="#">Compare products</a></li>
+      </ul>
+    </div>
+
+    <!-- CORPORATE -->
+    <div class="footer-col">
+      <h4>Corporate</h4>
+      <ul>
+        <li><a href="#">Become a Vendor</a></li>
+        <li><a href="#">Affiliate Program</a></li>
+        <li><a href="#">Farm Business</a></li>
+        <li><a href="#">Farm Careers</a></li>
+        <li><a href="#">Our Suppliers</a></li>
+        <li><a href="#">Accessibility</a></li>
+        <li><a href="#">Promotions</a></li>
+      </ul>
+    </div>
+
+    <!-- POPULAR -->
+    <div class="footer-col">
+      <h4>Popular</h4>
+      <ul>
+        <li><a href="#">Milk & Flavoured Milk</a></li>
+        <li><a href="#">Butter and Margarine</a></li>
+        <li><a href="#">Eggs Substitutes</a></li>
+        <li><a href="#">Marmalades</a></li>
+        <li><a href="#">Sour Cream and Dips</a></li>
+        <li><a href="#">Tea & Kombucha</a></li>
+        <li><a href="#">Cheese</a></li>
+      </ul>
+    </div>
+
+  </div>
+  
+</footer>
+<!-- ===== FOOTER BOTTOM ===== -->
+<div class="footer-bottom">
+
+  <!-- Payment -->
+  <div class="payment">
+    <p>Secured Payment Gateways</p>
+    <img src="image/payment.png" alt="Payments">
+  </div>
+
+  <hr>
+
+  <div class="footer-bottom-row">
+
+    <!-- Copyright -->
+    <div class="copy">
+      <p>© 2024, <span>Nest</span> - HTML Ecommerce Template</p>
+      <p>All rights reserved</p>
+    </div>
+
+    <!-- Helpline -->
+    <div class="helpline">
+      <div class="help-box">
+        <span>📞</span>
+        <div>
+          <h4>1900 - 6666</h4>
+          <p>Working 8:00 - 22:00</p>
+        </div>
+      </div>
+
+      <div class="help-box">
+        <span>📞</span>
+        <div>
+          <h4>1900 - 8888</h4>
+          <p>24/7 Support Center</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Social -->
+    <div class="social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="#">f</a>
+        <a href="#">t</a>
+        <a href="#">i</a>
+        <a href="#">p</a>
+        <a href="#">▶</a>
+      </div>
+      <p>Up to 15% discount on your first subscribe</p>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- COMPARE MODAL -->
+<div id="compareModal" class="compare-modal">
+
+  <div class="compare-box">
+
+    <!-- HEADER -->
+    <div class="compare-header">
+      <h2>Products Compare</h2>
+      <span class="close-btn" onclick="closeCompare()">×</span>
+    </div>
+
+    <!-- TABLE -->
+    <table class="compare-table">
+
+      <!-- PREVIEW -->
+      <tr>
+        <th>Preview</th>
+        <td>
+          <img src="image/3.png" alt="">
+        </td>
+        <td>
+          <img src="image/1.jpg" alt="">
+        </td>
+        <td>
+          <img src="image/2.png" alt="">
+        </td>
+      </tr>
+
+      <!-- NAME -->
+      <tr>
+        <th>Name</th>
+        <td>Nestle Cerelac</td>
+        <td>Pumpkin Spice Muffin Mix</td>
+        <td>Aptamil Gold</td>
+      </tr>
+
+      <!-- PRICE -->
+     <tr>
+      <th>price</th>
+  <td>$25.00</td>
+  <td>$39.25</td>
+  <td>$12.00</td> <!-- Make sure this matches the third product -->
+</tr>
+
+
+      <!-- DESCRIPTION -->
+      <tr>
+        <th>Description</th>
+        <td>Lorem Ipsum is simply dummy text of the printing industry.</td>
+        <td>Lorem Ipsum is simply dummy text of the printing industry.</td>
+        <td>Lorem Ipsum is simply dummy text of the printing industry.</td>
+      </tr>
+
+      <!-- RATING -->
+      <tr>
+        <th>Rating</th>
+        <td class="rating">★★★★★ (25)</td>
+        <td class="rating">★★★★★ (19)</td>
+        <td class="rating">★★★★★ (120)</td>
+      </tr>
+
+      <!-- WEIGHT -->
+      <tr>
+        <th>Weight</th>
+        <td>320 gram</td>
+        <td>370 gram</td>
+        <td>380 gram</td>
+      </tr>
+
+      <!-- STOCK -->
+      <tr>
+        <th>Stock status</th>
+        <td><span class="stock in">In Stock</span></td>
+        <td><span class="stock out">Out Of Stock</span></td>
+        <td><span class="stock in">In Stock</span></td>
+      </tr>
+
+      <!-- BUY -->
+      <tr>
+        <th>Buy Now</th>
+        <td><button class="cart-btn">Add To Cart</button></td>
+        <td><button class="cart-btn">Add To Cart</button></td>
+        <td><button class="cart-btn">Add To Cart</button></td>
+      </tr>
+
+    </table>
+
+  </div>
+
+</div>
+<div class="quick-view-overlay" id="quickView">
+  <div class="quick-box">
+
+    <span class="q-close" onclick="closeQuickView()">×</span>
+
+    <div class="q-left">
+      <img id="qMainImage" src="image/1.jpg" class="q-main-img">
+      <div class="q-thumbs">
+        <img src="image/033.png" onclick="changeImg(this)">
+        <img src="image/2.png" onclick="changeImg(this)">
+        <img src="image/5.png" onclick="changeImg(this)">
+      </div>
+    </div>
+
+    <div class="q-right">
+      <span class="q-category">Dress</span>
+      <h2>Wide Cotton Tunic Dress</h2>
+      <p class="q-review">⭐⭐⭐⭐☆ <span>10 Reviews</span></p>
+      <p class="q-stock">In Stock</p>
+
+      <!-- PRICE -->
+      <div class="q-price">
+        <del id="oldPrice">$9.35</del>
+        <span id="newPrice">$7.25</span>
+      </div>
+
+      <!-- SIZE OPTIONS -->
+      <div class="q-size">
+        <span class="q-size-label">Available In:</span>
+        <div class="q-size-options">
+          <button class="active"
+            onclick="selectSize(this)"
+            data-price="7.25"
+            data-old="9.35">small</button>
+
+          <button
+            onclick="selectSize(this)"
+            data-price="9.50"
+            data-old="11.00">medium</button>
+
+          <button
+            onclick="selectSize(this)"
+            data-price="12.00"
+            data-old="14.00">large</button>
+        </div>
+      </div>
+
+      <p class="q-desc">
+        Priyoshop has brought to you the Hijab 3 Pieces Combo Pack PS23.
+        Buy it at the best price.
+      </p>
+
+
+      <div class="q-cart-row">
+        <input type="number" value="1" min="1">
+        <button class="q-cart-btn">Add To Cart 🛒</button>
+        <button class="q-wish-btn">♡</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+<!-- JS -->
+
+<script>
+function addWishlist(event, btn){
+  event.preventDefault();
+
+  let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+  const card = btn.closest(".fg-card");
+
+  const product = {
+    name: card.querySelector("h4").innerText,
+    price: card.querySelector(".new").innerText,
+    img: card.querySelector("img").src
+  };
+
+  const exists = wishlist.find(item => item.name === product.name);
+
+  if(exists){
+    alert("Already in Wishlist ❤️");
+    return;
+  }
+
+  wishlist.push(product);
+  localStorage.setItem("wishlist", JSON.stringify(wishlist));
+
+  btn.innerHTML = "❤️";
+  btn.style.color = "red";
+
+  alert("Added to Wishlist ❤️");
+}
+function addWishlist(event, btn){
+  event.preventDefault();
+
+  let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+  const card = btn.closest(".fg-card, .product-card, .pwd-card");
+
+  const product = {
+    name: card.querySelector("h4")?.innerText,
+    price: card.querySelector(".new")?.innerText,
+    img: card.querySelector("img")?.src
+  };
+
+  if(!product.name) {
+    alert("Product not found!");
+    return;
+  }
+
+  const exists = wishlist.find(item => item.name === product.name);
+
+  if(exists){
+    alert("Already in Wishlist ❤️");
+    return;
+  }
+
+  wishlist.push(product);
+  localStorage.setItem("wishlist", JSON.stringify(wishlist));
+
+  alert("Added to Wishlist ❤️");
+}
+
+let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+function addWishlist(event, btn){
+  event.preventDefault();
+
+  const card = btn.closest(".fg-card");
+
+  const product = {
+    name: card.querySelector("h4").innerText,
+    price: card.querySelector(".new").innerText,
+    img: card.querySelector("img").src
+  };
+
+  // Duplicate check
+  const exists = wishlist.find(item => item.name === product.name);
+  if(exists){
+    alert("Already in Wishlist ❤️");
+    return;
+  }
+
+  wishlist.push(product);
+  localStorage.setItem("wishlist", JSON.stringify(wishlist));
+
+  btn.innerText = "❤️";
+  btn.style.color = "red";
+
+  alert("Product Wishlist me add ho gaya ❤️");
+}
+
+
+function addToCart(event) {
+  event.preventDefault();
+
+  const card = event.target.closest(".fg-card, .product-card, .pwd-card");
+  if (!card) return;
+
+  const name = card.querySelector("h4")?.innerText;
+  const price = parseFloat(
+    card.querySelector(".new")?.innerText.replace("$", "")
+  );
+  const img = card.querySelector("img")?.src;
+  const qtyInput = card.querySelector("input[type='number']");
+  const qty = qtyInput ? parseInt(qtyInput.value) : 1;
+
+  if (!name || !price) return;
+
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  const existing = cart.find(item => item.name === name);
+
+  if (existing) {
+    existing.qty += qty;
+  } else {
+    cart.push({ name, price, img, qty });
+  }
+
+  localStorage.setItem("cart", JSON.stringify(cart));
+  updateCartCount();
+
+  alert("🛒 Product added to cart!");
+}
+
+/* ================= HERO SLIDER ================= */
+let heroIndex = 0;
+
+
+function showHeroSlide(i) {
+  slides.forEach(s => s.classList.remove('active'));
+  slides[i].classList.add('active');
+}
+
+document.querySelector('.next')?.addEventListener('click', () => {
+  heroIndex = (heroIndex + 1) % slides.length;
+  showHeroSlide(heroIndex);
+});
+
+document.querySelector('.prev')?.addEventListener('click', () => {
+  heroIndex = (heroIndex - 1 + slides.length) % slides.length;
+  showHeroSlide(heroIndex);
+});
+
+setInterval(() => {
+  heroIndex = (heroIndex + 1) % slides.length;
+  showHeroSlide(heroIndex);
+}, 3000);
+
+/* ================= FEATURED GROCERY SLIDER ================= */
+function updateCartCount() {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  let totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+  const countEl = document.getElementById("cartCount");
+  if (countEl) countEl.innerText = totalQty;
+}
+
+/* page load par */
+document.addEventListener("DOMContentLoaded", updateCartCount);
+
+/* jab bhi cart add ho */
+const oldAddCart = window.addCart;
+window.addCart = function(event){
+  oldAddCart(event);
+  updateCartCount();
+}
+let fgIndex = 0;
+
+function fgSlide(dir) {
+  const cards = document.querySelectorAll(".fg-card");
+  const cardWidth = cards[0].offsetWidth + 20;
+  const max = cards.length - 4;
+
+  fgIndex += dir;
+  if (fgIndex < 0) fgIndex = 0;
+  if (fgIndex > max) fgIndex = max;
+
+  track.style.transform = `translateX(-${fgIndex * cardWidth}px)`;
+}
+
+/* ================= COMPARE MODAL ================= */
+function openCompare() {
+  document.getElementById("compareModal").classList.add("active");
+}
+function closeCompare() {
+  document.getElementById("compareModal").classList.remove("active");
+}
+
+/* ================= QUICK VIEW ================= */
+function openQuickView() {
+  document.getElementById("quickView").classList.add("active");
+}
+function closeQuickView() {
+  document.getElementById("quickView").classList.remove("active");
+}
+function changeImg(el) {
+  document.getElementById("qMainImage").src = el.src;
+}
+
+/* ================= CATEGORY TOGGLE ================= */
+function toggleSub(e, el) {
+  e.preventDefault();
+  const submenu = el.nextElementSibling;
+  const icon = el.querySelector(".icon");
+
+  submenu.classList.toggle("active");
+  icon.innerText = submenu.classList.contains("active") ? "−" : "+";
+}
+
+
+function addCart(event) {
+  event.preventDefault();
+
+  const btn = event.target;
+  const card = btn.closest('.fg-card, .pwd-card, .product-card');
+
+  if (!card) {
+    alert("Product container not found");
+    return;
+  }
+
+  const name = card.querySelector('h4')?.innerText || "Product";
+  const priceText = card.querySelector('.new')?.innerText || "$0";
+  const price = parseFloat(priceText.replace('$', ''));
+  const img = card.querySelector('img')?.getAttribute('src') || "";
+  const qtyInput = card.querySelector('input[type="number"]');
+  const qty = qtyInput ? parseInt(qtyInput.value) : 1;
+
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  let existing = cart.find(item => item.name === name);
+
+  if (existing) {
+    existing.qty += qty;
+  } else {
+    cart.push({
+      name,
+      price,
+      img,
+      qty
+    });
+  }
+
+  localStorage.setItem("cart", JSON.stringify(cart));
+
+  alert("Product Added to Cart 🛒");
+}
+
+
+document.addEventListener("input", function(e){
+  if(e.target.matches('.cart input[type="number"]')){
+    if(e.target.value < 1 || e.target.value === ""){
+      e.target.value = 1;
+    }
+  }
+});
+document.addEventListener("DOMContentLoaded", () => {
+
+  const track = document.querySelector(".cards-container");
+  const cards = Array.from(track.children);
+  const visibleCards = 4;
+  const gap = 20;
+
+  if(cards.length !== 6) return;
+
+  const cardWidth = cards[0].offsetWidth + gap;
+
+  /* 🔁 DUPLICATE ALL 6 CARDS */
+  cards.forEach(card => {
+    track.appendChild(card.cloneNode(true));
+  });
+
+  let index = 0;
+
+  window.fgSlide = function(dir){
+    index += dir;
+
+    track.style.transition = "0.4s ease";
+    track.style.transform =
+      `translateX(-${index * cardWidth}px)`;
+
+    if(index >= cards.length){
+      setTimeout(()=>{
+        track.style.transition = "none";
+        index = 0;
+        track.style.transform = "translateX(0)";
+      },400);
+    }
+
+    if(index < 0){
+      track.style.transition = "none";
+      index = cards.length - 1;
+      track.style.transform =
+        `translateX(-${index * cardWidth}px)`;
+    }
+  };
+
+});
+
+let index = 0;
+const track = document.getElementById("fgTrack");
+const cardWidth = 260; // card + gap
+
+function fgSlide(dir) {
+  const maxIndex = track.children.length - 4;
+  index += dir;
+
+  if (index < 0) index = 0;
+  if (index > maxIndex) index = maxIndex;
+
+  track.style.transform = `translateX(-${index * cardWidth}px)`;
+}
+
+
+/* ================= HERO SLIDER ================= */
+
+let slides = document.querySelectorAll('.slide');
+let prev = document.querySelector('.prev');
+let next = document.querySelector('.next');
+
+
+function showSlide(i) {
+  slides.forEach(slide => slide.classList.remove('active'));
+  slides[i].classList.add('active');
+}
+
+if(prev && next && slides.length){
+
+  next.addEventListener('click', () => {
+    index = (index + 1) % slides.length;
+    showSlide(index);
+  });
+
+  prev.addEventListener('click', () => {
+    index = (index - 1 + slides.length) % slides.length;
+    showSlide(index);
+  });
+
+  setInterval(() => {
+    index = (index + 1) % slides.length;
+    showSlide(index);
+  }, 2000);
+}
+
+/* ================= SHOP DROPDOWN ================= */
+
+const shopItem = document.querySelector(".shop-item");
+
+if(shopItem){
+  shopItem.querySelector("a").addEventListener("click", function (e) {
+    e.preventDefault();
+    shopItem.classList.toggle("active");
+  });
+
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest(".shop-item")) {
+      shopItem.classList.remove("active");
+    }
+  });
+}
+
+/* ================= CATEGORY ================= */
+
+function toggleSub(e, element) {
+  e.preventDefault();
+  const submenu = element.nextElementSibling;
+  const icon = element.querySelector(".icon");
+  if (!submenu) return;
+  submenu.classList.toggle("active");
+  icon.innerText = submenu.classList.contains("active") ? "−" : "+";
+}
+
+/* ================= FEATURED GROCERY SLIDER ================= */
+
+
+const cards = Array.from(document.querySelectorAll(".fg-card"));
+
+if(track && cards.length){
+
+  const gap = 20;
+  const cardWidth = cards[0].offsetWidth + gap;
+
+  cards.slice(0,3).forEach(card=>{
+    track.appendChild(card.cloneNode(true));
+  });
+
+  cards.slice(-3).reverse().forEach(card=>{
+    track.insertBefore(card.cloneNode(true), track.firstChild);
+  });
+
+  let fgIndex = 3;
+  track.style.transform = `translateX(-${fgIndex * cardWidth}px)`;
+
+  function fgSlide(dir){
+    fgIndex += dir;
+    track.style.transition = "0.4s";
+    track.style.transform = `translateX(-${fgIndex * cardWidth}px)`;
+  }
+  window.fgSlide = fgSlide;
+
+  track.addEventListener("transitionend",()=>{
+    if(fgIndex >= cards.length + 3) fgIndex = 3;
+    if(fgIndex < 3) fgIndex = cards.length + 2;
+    track.style.transition = "none";
+    track.style.transform = `translateX(-${fgIndex * cardWidth}px)`;
+  });
+}
+
+/* ================= IMG BOX CLICK ================= */
+
+const imgBoxes = document.querySelectorAll(".img-box");
+
+imgBoxes.forEach(box => {
+  box.addEventListener("click", () => {
+    imgBoxes.forEach(b => b.classList.remove("active"));
+    box.classList.add("active");
+  });
+});
+
+/* ================= 🔥 ICON CLICK FIX (MAIN FIX) ================= */
+
+document.querySelectorAll(".icon-btn").forEach(btn=>{
+  btn.addEventListener("click",e=>{
+    e.stopPropagation();   // 👈 यही fix है
+  });
+});
+
+/* ================= WISHLIST ================= */
+
+function showToast(msg){
+  let toast = document.getElementById("toast");
+  if(!toast){
+    toast = document.createElement("div");
+    toast.id="toast";
+    document.body.appendChild(toast);
+  }
+  toast.innerHTML = "✔ " + msg;
+  toast.style.display="block";
+  setTimeout(()=>toast.style.display="none",3000);
+}
+
+function addWishlist(e, btn){
+  e.stopPropagation();
+
+  let w = JSON.parse(localStorage.getItem("wishlist")) || [];
+  let id = btn.dataset.id;
+
+  if(w.includes(id)){
+    showToast("Already in wishlist ❤️");
+    return;
+  }
+
+  w.push(id);
+  localStorage.setItem("wishlist", JSON.stringify(w));
+  showToast("Added to wishlist ❤️");
+}
+
+/* ================= COMPARE ================= */
+
+function openCompare(e){
+  e.stopPropagation();
+  alert("Added to Compare 🔁");
+}
+
+/* ================= QUICK VIEW ================= */
+function openQuickView(e){
+  if(e) e.stopPropagation();
+
+  alert("Quick View Open 👁");   // ✅ MESSAGE
+
+  document.getElementById("quickView").style.display = "flex";
+}
+
+function closeQuickView(){
+  document.getElementById("quickView").style.display = "none";
+}
+
+function changeImg(el){
+  document.getElementById("qMainImage").src = el.src;
+}
+
+/* ================= CART ================= */
+
+function addCart(){
+  alert("Product Added to Cart 🛒");
+}
+function openCompare(){
+  alert("Compare clicked");   // 🔥 MUST SHOW
+  document.getElementById("compareModal").style.display="block";
+}
+
+function closeCompare(){
+  document.getElementById("compareModal").style.display="none";
+}
+
+</script>
+
+<div id="toast" class="toast"></div>
+
+
+
+
+
+
+</body>
+</html>
